@@ -1,0 +1,14 @@
+[Unit]
+Description=Zadachnik SQLite task app
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/zadachnik
+ExecStart=/usr/bin/node /opt/zadachnik/server.js
+Restart=always
+RestartSec=5
+User=root
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
