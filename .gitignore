@@ -1,5 +1,7 @@
 node_modules/
 .env
 *.log
-zadachnik.db
-files/
+data/*.db
+uploads/*
+!uploads/.gitkeep
+!data/.gitkeep
